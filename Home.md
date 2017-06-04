@@ -1,7 +1,7 @@
 
 **Project Description**
 
-This tool allows you to reuse your old [6Dof](http://en.wikipedia.org/wiki/Six_degrees_of_freedom) **# ## ### ### **device with serial connection ([RS-232](http://en.wikipedia.org/wiki/RS-232)) in current versions of Windows OS (x86 and x64).
+This tool allows you to reuse your old [6Dof](http://en.wikipedia.org/wiki/Six_degrees_of_freedom) device with serial connection ([RS-232](http://en.wikipedia.org/wiki/RS-232)) in current versions of Windows OS (x86 and x64).
 
 
 
